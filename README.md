@@ -1,4 +1,4 @@
-# CowsaySVG
+# Cowsay-SVG
 
 <div align="center">
   <img 
@@ -8,7 +8,7 @@
 </div>
 <br/>
 
-CowsaySVG transforms ASCII art from cowsay through [Neo-cowsay](https://github.com/Code-Hex/Neo-cowsay) into colorful, scalable vector graphics with optional animations. Perfect for websites, READMEs, and dashboards.
+Cowsay-SVG transforms ASCII art from cowsay through [Neo-cowsay](https://github.com/Code-Hex/Neo-cowsay) into colorful, scalable vector graphics with optional animations. Perfect for websites, READMEs, and dashboards.
 ## Features
 
 - **Dynamic Color Control**: Specify any number of colors for gradients
@@ -41,7 +41,7 @@ CowsaySVG transforms ASCII art from cowsay through [Neo-cowsay](https://github.c
 
 Click the button below to instantly deploy this project to Vercel:
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/ScrKiddie/CowsaySVG)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Hilmi-Raif/Cowsay-SVG)
 
 ## Environment
 | Variable  | Description                                                                        | Example Value                     |
@@ -53,8 +53,6 @@ Click the button below to instantly deploy this project to Vercel:
 
 ## License
 
-This project is licensed under the **MIT License**.
+This project is licensed under the **MIT License** and uses [Neo-cowsay](https://github.com/Code-Hex/Neo-cowsay), which is licensed under the **Artistic License** or **GPL**. For more details, see the [Neo-cowsay documentation](https://github.com/Code-Hex/Neo-cowsay).
 
-This project uses [Neo-cowsay](https://github.com/Code-Hex/Neo-cowsay), which is licensed under the **Artistic License** or **GNU General Public License (GPL)**.
 
-For more details, please refer to the original [Neo-cowsay documentation](https://github.com/Code-Hex/Neo-cowsay).
